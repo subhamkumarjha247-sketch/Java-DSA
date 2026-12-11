@@ -118,6 +118,7 @@ class Linkedlist{       //  USER DEFINE DATA STRUCTURE
 }
 
 public class LinkedList_06_LinkedListDataStructure {
+
     static void main(String[] args) {
         Linkedlist ll =new Linkedlist();
         ll.addAtTail(10);
